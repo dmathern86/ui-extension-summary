@@ -1,0 +1,29 @@
+product:
+  cluster-capacity: Cluster Capacity
+
+clusterCapacity:
+  title: Cluster Capacity
+  asOf: "Data as of {date} (updates live)"
+  exportCsv: Export CSV
+  noPermission: You need permission to list clusters and nodes in Rancher (management.cattle.io) to see this dashboard.
+  nav:
+    dashboard: Dashboard
+  options:
+    dedicatedOnly: Count only dedicated worker nodes
+    dedicatedOnlyTooltip: When enabled, nodes that also run the control plane or etcd are not counted as workers (for example single-node clusters).
+    includeLocal: Include the local (Rancher) cluster
+  summary:
+    workers: Worker nodes across all clusters
+    all: All nodes
+    workerNodes: Worker nodes
+    workerCpus: Worker CPUs
+    clusters: Clusters
+    totalNodes: Nodes
+    totalCpus: CPUs
+  table:
+    workerNodes: Worker Nodes
+    workerCpus: Worker CPUs
+    totalNodes: All Nodes
+    totalCpus: All CPUs
+    local: local
+    noRows: No clusters found
